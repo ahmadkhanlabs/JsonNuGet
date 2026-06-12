@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<users>
+  <user>
+    <id>1</id>
+    <name>Kevin Li</name>
+    <age>30</age>
+    <city>New York</city>
+  </user>
+
+  <user>
+    <id>2</id>
+    <name>Ahmad Khan</name>
+    <age>23</age>
+    <city>Vilnius</city>
+  </user>
+
+  <user>
+    <id>3</id>
+    <name>Mark Smith</name>
+    <age>28</age>
+    <city>London</city>
+  </user>
+</users>

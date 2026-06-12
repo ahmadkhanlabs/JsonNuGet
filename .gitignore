@@ -1,0 +1,10 @@
+# Build output folders
+bin/
+obj/
+
+# Visual Studio / VS Code user settings
+.vs/
+.vscode/
+
+# macOS system files
+.DS_Store

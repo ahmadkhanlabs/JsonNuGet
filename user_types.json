@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "Id": 1,
+      "Name": "Kevin Li",
+      "Age": 30,
+      "City": "New York",
+      "user_type": "Admin",
+      "Department": "IT",
+      "CanManageUsers": true
+    },
+    {
+      "Id": 2,
+      "Name": "Ahmad Khan",
+      "Age": 23,
+      "City": "Vilnius",
+      "user_type": "Regular",
+      "MembershipLevel": "Standard"
+    },
+    {
+      "Id": 3,
+      "Name": "Mark Smith",
+      "Age": 28,
+      "City": "London",
+      "user_type": "Regular",
+      "MembershipLevel": "Premium"
+    }
+  ]
+}

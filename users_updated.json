@@ -1,0 +1,32 @@
+{
+  "Users": [
+    {
+      "Id": 1,
+      "Name": "Kevin Li",
+      "Age": 30,
+      "City": "New York",
+      "user_type": "Basic"
+    },
+    {
+      "Id": 2,
+      "Name": "Ahmad Khan",
+      "Age": 23,
+      "City": "Vilnius",
+      "user_type": "Basic"
+    },
+    {
+      "Id": 3,
+      "Name": "Mark Smith",
+      "Age": 28,
+      "City": "London",
+      "user_type": "Basic"
+    },
+    {
+      "Id": 4,
+      "Name": "Anna Brown",
+      "Age": 26,
+      "City": "Stockholm",
+      "user_type": "Basic"
+    }
+  ]
+}
